@@ -149,3 +149,15 @@ Once the installation is finished, you can go into your gallery. Login with your
     ![](https://ressources.piwigo.com/uploads/c/v/7/cv7jpz6hf8//2026/06/26/20260626155501-7cf8f4d0.webp)
     <figcaption>Piwigo is installed</figcaption>
 </figure>
+
+## Check a private album
+
+Upload a sample photo to a test album before importing your library. In the
+album's **Permissions** tab, set the album to **Private** and grant access to a
+test user or group. Open the gallery as the permitted user and check that the
+photo appears. Then sign out of Piwigo and check that the album is hidden from
+guests. See [Permissions and album visibility](../../organizing-albums/permissions-and-album-visibility.md) for details.
+
+The [Piwigo example on Weeny Cloud](https://weeny.cloud/recipes/piwigo) walks
+through the same check using the Piwigo Docker image on a server with private
+HTTPS.
