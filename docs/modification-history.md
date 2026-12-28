@@ -1,9 +1,11 @@
 ---
 title: Modification history
-description: "26/11/2026: Add clause to Terms of Service: named administrator accounts"
+description: "28/12/2026: Add clause to Terms of Service: support requires an up-to-date Piwigo (self-hosted installations)"
 ---
 
 # Modification history
+
+28/12/2026: Add clause to Terms of Service: support requires an up-to-date Piwigo (self-hosted installations)
 
 26/11/2026: Add clause to Terms of Service: named administrator accounts
 
