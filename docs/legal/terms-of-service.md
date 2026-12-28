@@ -194,6 +194,8 @@ Unless explicitly stated otherwise, support services do not include:
 - custom development or modifications to the Piwigo source code
 - support for components not covered by the selected support plan
 
+Support services apply only to installations running the latest stable version of Piwigo. When a new major version is released (from 16 to 17, for example), the user has 2 weeks to update.
+
 Any request outside the scope of support may be subject to additional charges.
 
 ### 12.3 Modified code
